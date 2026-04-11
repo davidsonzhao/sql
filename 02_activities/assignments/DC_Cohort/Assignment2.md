@@ -56,7 +56,11 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+
+Type 1 slowly changing dimensions allows for overwriting of tables. Such an architecture for the CUSTOMER_ADDRESS table would allow for the address to be updated if the customer changes address. 
+
+Type 2 slowly changing dimensions adds new rows to keep the old information. Such an architecture for the CUSTOMER_ADDRESS table would involve adding a new row to contain the new address information if the customer changes address.  
+
 ```
 
 ***
@@ -191,5 +195,7 @@ Consider, for example, concepts of labour, bias, LLM proliferation, moderating c
 
 
 ```
-Your thoughts...
+
+The article "Neural nets are just people all the way down" authored by Vicki Boykis and published on their substack describes the limitations of automation and artificial intelligence with the respect to a continued need for human input. The author provides a brief history into the development of artificial intelligence and examples by which human input was required for its development, for example ImageNet which is a collection of images and human-input labels and WordNet which is a database created by linguists that contains synsets which allow for identification of synonymous words. Towards the end of the article, the author touches on the potential ethical dilemmas that can arise from the reliance of human input for artificial intelligence. It was mentioned that human users that provided labels for ImageNet could use offensive terms, which would have to be manually reviewed and removed to prevent those labels from being used as training for artificial intelligence. However, this idea can be further extended to other more destructive forms of human bias or discrimination. If these biases or discriminatory ideas are allowed to go unchecked for artificial intelligence training, the inequalities that we observe in society can be propagated through these new powerful technologies. With the increasing role of artificial intelligence in our everyday lives, it is important that we continue to be mindful of the limitations of these technologies and implement the appropriate safeguards to prevent these ethical issues. 
+
 ```
